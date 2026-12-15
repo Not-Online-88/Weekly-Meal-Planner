@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Ride Fuel",
+      "hasCanvas": false,
+      "bodyTextLen": 5544,
+      "bodyTextHash": "84ad657c304f5f07804a22b710b25d7f50d4c48fec4ae9e5733faf7c4df144ab",
+      "bodyTextPrefix": "100–200 MILES / WEEK Ride Fuel Daily target 2400 kcal · 138 g pr",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Ride Fuel",
+      "hasCanvas": false,
+      "bodyTextLen": 5544,
+      "bodyTextHash": "84ad657c304f5f07804a22b710b25d7f50d4c48fec4ae9e5733faf7c4df144ab",
+      "bodyTextPrefix": "100–200 MILES / WEEK Ride Fuel Daily target 2400 kcal · 138 g pr",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-preview.json"
+}

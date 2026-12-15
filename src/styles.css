@@ -1,0 +1,61 @@
+@import "tailwindcss";
+
+@theme {
+  --color-bg: #1a1612;
+  --color-surface: #26211b;
+  --color-surface-2: #312b24;
+  --color-fg: #f4efe6;
+  --color-muted: #b7aa9a;
+  --color-primary: #e07a3d;
+  --color-primary-fg: #1a1612;
+  --color-border: #3d342c;
+  --color-done: #7d9a62;
+  --font-sans: "Source Sans 3", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Fraunces", ui-serif, Georgia, serif;
+  --radius: 1rem;
+}
+
+@layer base {
+  html,
+  body {
+    background: var(--color-bg);
+    color: var(--color-fg);
+    font-family: var(--font-sans);
+    min-height: 100%;
+  }
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
+    cursor: pointer;
+  }
+  body {
+    margin: 0;
+  }
+}
+
+@utility font-display {
+  font-family: var(--font-display);
+}
+
+@utility text-bg {
+  color: var(--color-bg);
+}
+
+@utility bg-done {
+  background-color: var(--color-done);
+}
+
+@utility text-done {
+  color: var(--color-done);
+}
+
+@keyframes wheel-spin {
+  from {
+    transform: rotate(0deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .spin-disc {
+    transition: none !important;
+  }
+}
